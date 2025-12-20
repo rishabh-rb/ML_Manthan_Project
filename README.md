@@ -49,12 +49,13 @@ The dataset contains construction-related features:
 
 ## 📊 Model Performance (Testing Data)
 
-| Model | RMSE | R² |
-|------|------|
-| Linear Regression | ~1.79 | ~0.83 |
-| Random Forest | ~0.67 | ~0.98 |
-| XGBoost | **~0.48** | **~0.99** |
-| NGBoost | ~0.93 | ~0.95 |
+| Model              | RMSE ↓ | R² ↑ |
+|--------------------|--------|------|
+| Linear Regression  | ~1.79  | ~0.83 |
+| Random Forest      | ~0.67  | ~0.98 |
+| XGBoost ⭐          | **~0.48** | **~0.99** |
+| NGBoost            | ~0.93  | ~0.95 |
+
 
 ✔ **XGBoost** performed best for point prediction  
 ✔ **NGBoost** provided reliable uncertainty bounds (95% PI coverage > 98%)
